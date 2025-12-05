@@ -1,0 +1,1 @@
+A more advanced table made with HTML, stylized by CSS, still very simple though
